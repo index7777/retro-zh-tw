@@ -9,6 +9,7 @@
 | 遊戲 | 平台 | 中文補丁 | 高清字包 | 狀態 |
 |---|---|---|---|---|
 | [時空幻境 Tales of Destiny](games/tales-of-destiny.md) | PS1 | v0.3 | v0.3（DuckStation） | 測試版 |
+| [時空幻境：幻想傳奇 Tales of Phantasia](games/tales-of-phantasia.md) | PS1 | v0.1 | v0.1（DuckStation） | 測試版 |
 
 下載都在 [Releases](https://github.com/index7777/retro-zh-tw/releases)。
 
