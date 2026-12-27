@@ -1,6 +1,6 @@
 # 時空幻境：幻想傳奇 Tales of Phantasia（PS1）
 
-目前版本：**v0.1 測試版**（2026-12-27）
+目前版本：**v0.2 測試版**（2026-12-27）
 
 ## 需要的原版
 
@@ -16,7 +16,7 @@
 
 ## 一、套中文補丁
 
-1. 下載 `tales-of-phantasia-zh-tw-v0.1.zip`，全部解壓縮。
+1. 下載 `tales-of-phantasia-zh-tw-v0.2.zip`，全部解壓縮。
 2. 把原版的 bin 拖到「把原版bin拖到這裡.bat」上放開，等它跑完。原版檔不會被改到。
 3. 用模擬器開 `phantasia-zh.cue`。
 
@@ -26,11 +26,11 @@
 xdelta3 -d -s "原版.bin" tales-of-phantasia-zh-tw.xdelta "phantasia-zh.bin"
 ```
 
-套好的 bin SHA1：`0e06ff5dc3eb6c47a142058bda73b737837bfb76`
+套好的 bin SHA1：`85efd85a1712a39c5043ab5eb5784fcce7c6b9db`
 
 ## 二、裝高清字包（選用，只支援 DuckStation）
 
-1. 下載 `tales-of-phantasia-hd-font-v0.1.zip`，全部解壓縮。
+1. 下載 `tales-of-phantasia-hd-font-v0.2.zip`，全部解壓縮。
 2. 關掉 DuckStation，執行「安裝高清字.bat」。
 3. 照畫面上「請調整」的項目改 DuckStation 設定。
 4. 重新開遊戲。
@@ -51,9 +51,12 @@ xdelta3 -d -s "原版.bin" tales-of-phantasia-zh-tw.xdelta "phantasia-zh.bin"
 
 - 還沒有人從頭玩到破關。
 - 這些沒測過：商店、旅店、升級、讀檔、圖鑑、世界地圖的店家一覽、敵人的招式名、PS1 實機。
-- 閒聊的台詞是用聽的翻的，可能有聽錯的地方。
 - 主角名字取滿 6 個字，主選單的名字會碰到 HP。
 - 高清字包不含標題背景、地圖和人物；是／否泡泡、城鎮店名、戰鬥指令圖、開場的配音名單也還是原本的解析度。
+
+## 參考資料
+
+- 閒聊的日文參考了網站「マジェスティックファンタジアン」的[逐字稿](https://www.mj-phantasian.net/top/fc/fc.html)，特此感謝。
 
 ## 使用的字型與工具
 
@@ -62,3 +65,8 @@ xdelta3 -d -s "原版.bin" tales-of-phantasia-zh-tw.xdelta "phantasia-zh.bin"
 - 標題選單與高清字：Noto Sans CJK、Noto Serif CJK，SIL Open Font License 1.1。
 - 標誌放大：Real-ESRGAN，BSD 3-Clause。
 - 補丁附的 xdelta3 3.0.11：GPL，原始碼在 <https://github.com/jmacd/xdelta-gpl>。
+
+## 更新紀錄
+
+- v0.2（2026-12-27）：閒聊字幕依逐字稿校正 26 段。
+- v0.1（2026-12-27）：第一個公開測試版。
